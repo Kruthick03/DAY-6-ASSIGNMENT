@@ -1,0 +1,11 @@
+com\day6minibugtracker\models\Bug.class
+com\day6minibugtracker\util\DBUtil.class
+com\day6minibugtracker\util\HikariConfig.class
+com\day6minibugtracker\models\Issue.class
+com\day6minibugtracker\services\IssueService.class
+com\day6minibugtracker\dao\BugDAO.class
+com\day6minibugtracker\models\User.class
+com\day6minibugtracker\exceptions\EmptyTitleException.class
+com\day6minibugtracker\models\Task.class
+com\day6minibugtracker\exceptions\InvalidSeverityException.class
+com\day6minibugtracker\App.class
